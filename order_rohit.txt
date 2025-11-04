@@ -1,0 +1,4 @@
+Customer Name: rohit
+Items Purchased:
+pen - Qty: 12 - Price: 360.0
+Total Bill: 324.0
